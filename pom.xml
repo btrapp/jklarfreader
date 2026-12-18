@@ -283,11 +283,7 @@
 		<dependency>
 			<groupId>tools.jackson.core</groupId>
 			<artifactId>jackson-databind</artifactId>
-<<<<<<< HEAD
-			<version>3.2.3</version>
-=======
 			<version>3.3.1</version>
->>>>>>> develop
 		</dependency>
 	</dependencies>
 
